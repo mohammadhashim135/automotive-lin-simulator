@@ -38,7 +38,7 @@ LOGS_DIR = PROJECT_ROOT / "logs"
 
 st.set_page_config(
     page_title="Automotive LIN Telemetry Cockpit",
-    page_icon="◈",
+    page_icon=str(PROJECT_ROOT / "dashboard" / "favicon.svg"),
     layout="wide",
     initial_sidebar_state="expanded",
 )
