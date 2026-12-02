@@ -1,0 +1,30 @@
+[     0.00 ms] #0001 [Normal_Operation] ID=0x10 PID=0x50 MASTER_TO_SLAVE PUB=LIN_Master                DATA=[02 55 02 00            ] CHK=0x56(ENH) STATUS=OK
+[    10.00 ms] #0002 [Normal_Operation] ID=0x11 PID=0x11 SLAVE_TO_MASTER PUB=Lighting_Control_Module   DATA=[02 55 02 00            ] CHK=0x95(ENH) STATUS=OK
+[    20.00 ms] #0003 [Normal_Operation] ID=0x20 PID=0x20 SLAVE_TO_MASTER PUB=Temperature_Sensor_Module DATA=[7F 70 00 01            ] CHK=0xEE(ENH) STATUS=OK
+[    35.00 ms] #0004 [Normal_Operation] ID=0x30 PID=0xF0 MASTER_TO_SLAVE PUB=LIN_Master                DATA=[02 19 01               ] CHK=0xF2(ENH) STATUS=OK
+[    45.00 ms] #0005 [Normal_Operation] ID=0x31 PID=0xB1 SLAVE_TO_MASTER PUB=Door_Control_Module       DATA=[00 11 05 00            ] CHK=0x38(ENH) STATUS=OK
+[    60.00 ms] #0006 [Normal_Operation] ID=0x10 PID=0x50 MASTER_TO_SLAVE PUB=LIN_Master                DATA=[02 55 02 00            ] CHK=0x56(ENH) STATUS=OK
+[    70.00 ms] #0007 [Normal_Operation] ID=0x11 PID=0x11 SLAVE_TO_MASTER PUB=Lighting_Control_Module   DATA=[02 55 02 00            ] CHK=0x95(ENH) STATUS=OK
+[    80.00 ms] #0008 [Normal_Operation] ID=0x20 PID=0x20 SLAVE_TO_MASTER PUB=Temperature_Sensor_Module DATA=[7F 70 00 02            ] CHK=0xED(ENH) STATUS=OK
+[    95.00 ms] #0009 [Normal_Operation] ID=0x30 PID=0xF0 MASTER_TO_SLAVE PUB=LIN_Master                DATA=[02 19 01               ] CHK=0xF2(ENH) STATUS=OK
+[   105.00 ms] #0010 [Normal_Operation] ID=0x31 PID=0xB1 SLAVE_TO_MASTER PUB=Door_Control_Module       DATA=[00 11 0A 00            ] CHK=0x33(ENH) STATUS=OK
+[   120.00 ms] #0011 [Normal_Operation] ID=0x10 PID=0x50 MASTER_TO_SLAVE PUB=LIN_Master                DATA=[02 55 02 00            ] CHK=0x56(ENH) STATUS=OK
+[   130.00 ms] #0012 [Normal_Operation] ID=0x11 PID=0x11 SLAVE_TO_MASTER PUB=Lighting_Control_Module   DATA=[02 55 02 00            ] CHK=0x95(ENH) STATUS=OK
+[   140.00 ms] #0013 [Normal_Operation] ID=0x20 PID=0x20 SLAVE_TO_MASTER PUB=Temperature_Sensor_Module DATA=[7F 70 00 03            ] CHK=0xEC(ENH) STATUS=OK
+[   155.00 ms] #0014 [Normal_Operation] ID=0x30 PID=0xF0 MASTER_TO_SLAVE PUB=LIN_Master                DATA=[02 19 01               ] CHK=0xF2(ENH) STATUS=OK
+[   165.00 ms] #0015 [Normal_Operation] ID=0x31 PID=0xB1 SLAVE_TO_MASTER PUB=Door_Control_Module       DATA=[00 11 0F 00            ] CHK=0x2E(ENH) STATUS=OK
+[   180.00 ms] #0016 [Diagnostic_Check] ID=0x3C PID=0x3C MASTER_TO_SLAVE PUB=LIN_Master                DATA=[01 06 B2 FF FF FF FF FF] CHK=0x46(CLA) STATUS=OK
+[   200.00 ms] #0017 [Diagnostic_Check] ID=0x11 PID=0x11 SLAVE_TO_MASTER PUB=Lighting_Control_Module   DATA=[02 55 02 00            ] CHK=0x95(ENH) STATUS=OK
+[   210.00 ms] #0018 [Diagnostic_Check] ID=0x20 PID=0x20 SLAVE_TO_MASTER PUB=Temperature_Sensor_Module DATA=[7F 70 00 04            ] CHK=0xEB(ENH) STATUS=OK
+[   220.00 ms] #0019 [Diagnostic_Check] ID=0x31 PID=0xB1 SLAVE_TO_MASTER PUB=Door_Control_Module       DATA=[00 11 14 00            ] CHK=0x29(ENH) STATUS=OK
+[   230.00 ms] #0020 [Normal_Operation] ID=0x10 PID=0x10 MASTER_TO_SLAVE PUB=LIN_Master                DATA=[-                      ] CHK=--(ENH) STATUS=PID_ERROR | ERR=Corrupted PID 0x10 (expected 0x50) for frame 0x10
+[   240.00 ms] #0021 [Normal_Operation] ID=0x11 PID=0x11 SLAVE_TO_MASTER PUB=Lighting_Control_Module   DATA=[02 55 02 00            ] CHK=0x6A(ENH) STATUS=CHECKSUM_ERROR | ERR=Checksum error from Lighting_Control_Module on 0x11: received 0x6A
+[   250.00 ms] #0022 [Normal_Operation] ID=0x20 PID=0x20 SLAVE_TO_MASTER PUB=NONE                      DATA=[-                      ] CHK=--(ENH) STATUS=TIMEOUT | ERR=Injected missing slave response for frame 0x20
+[   265.00 ms] #0023 [Normal_Operation] ID=0x30 PID=0xF0 MASTER_TO_SLAVE PUB=LIN_Master                DATA=[FE FE FE               ] CHK=0x12(ENH) STATUS=PAYLOAD_ERROR | ERR=Invalid payload rejected by subscriber(s) on 0x30
+[   275.00 ms] #0024 [Normal_Operation] ID=0x31 PID=0xB1 SLAVE_TO_MASTER PUB=Door_Control_Module       DATA=[00 11                  ] CHK=0x3D(ENH) STATUS=LENGTH_ERROR | ERR=Incorrect response DLC 2 (expected 4) from Door_Control_Module on 0x31
+[   290.00 ms] #0025 [Normal_Operation] ID=0x10 PID=0x50 MASTER_TO_SLAVE PUB=LIN_Master                DATA=[02 55 02 00            ] CHK=0x56(ENH) STATUS=OK
+[   300.00 ms] #0026 [Normal_Operation] ID=0x11 PID=0x11 SLAVE_TO_MASTER PUB=Lighting_Control_Module   DATA=[02 55 02 00            ] CHK=0x95(ENH) STATUS=OK
+[   310.00 ms] #0027 [Normal_Operation] ID=0x20 PID=0x20 SLAVE_TO_MASTER PUB=Temperature_Sensor_Module DATA=[-                      ] CHK=--(ENH) STATUS=TIMEOUT | ERR=Communication timeout from Temperature_Sensor_Module on 0x20: 31.20 ms > 5.00 ms
+[   325.00 ms] #0028 [Normal_Operation] ID=0x30 PID=0xF0 MASTER_TO_SLAVE PUB=LIN_Master                DATA=[02 19 01               ] CHK=0xF2(ENH) STATUS=OK
+[   335.00 ms] #0029 [Normal_Operation] ID=0x31 PID=0xB1 SLAVE_TO_MASTER PUB=Door_Control_Module       DATA=[00 11 19 00            ] CHK=0x24(ENH) STATUS=OK
+[   350.00 ms] #0030 [UNSOLICITED] ID=0x31 PID=0xB1 SLAVE_TO_MASTER PUB=Door_Control_Module       DATA=[00 01 19 00            ] CHK=0x34(ENH) STATUS=UNEXPECTED_RESPONSE | ERR=Unsolicited response from Door_Control_Module on 0x31 without master header

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.so
+*.dylib
+.DS_Store
+logs/*.log
+logs/*.jsonl
+!logs/sample_*.log
+!logs/sample_*.jsonl
+reports/*.html
+reports/*.json
+!reports/sample_*

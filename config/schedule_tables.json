@@ -1,0 +1,117 @@
+{
+  "active_table": "Normal_Operation",
+  "tables": [
+    {
+      "name": "Normal_Operation",
+      "lin_version": "LIN_2_2",
+      "baud_rate": 19200,
+      "entries": [
+        {
+          "name": "LCM_Command",
+          "frame_id": "0x10",
+          "direction": "MASTER_TO_SLAVE",
+          "dlc": 4,
+          "slot_ms": 10.0
+        },
+        {
+          "name": "LCM_Status",
+          "frame_id": "0x11",
+          "direction": "SLAVE_TO_MASTER",
+          "dlc": 4,
+          "slot_ms": 10.0
+        },
+        {
+          "name": "TSM_Temperature",
+          "frame_id": "0x20",
+          "direction": "SLAVE_TO_MASTER",
+          "dlc": 4,
+          "slot_ms": 15.0
+        },
+        {
+          "name": "DCM_Command",
+          "frame_id": "0x30",
+          "direction": "MASTER_TO_SLAVE",
+          "dlc": 3,
+          "slot_ms": 10.0
+        },
+        {
+          "name": "DCM_Status",
+          "frame_id": "0x31",
+          "direction": "SLAVE_TO_MASTER",
+          "dlc": 4,
+          "slot_ms": 15.0
+        }
+      ]
+    },
+    {
+      "name": "Fast_Sensor_Poll",
+      "lin_version": "LIN_2_2",
+      "baud_rate": 19200,
+      "entries": [
+        {
+          "name": "TSM_Temperature_A",
+          "frame_id": "0x20",
+          "direction": "SLAVE_TO_MASTER",
+          "dlc": 4,
+          "slot_ms": 10.0
+        },
+        {
+          "name": "DCM_Status_A",
+          "frame_id": "0x31",
+          "direction": "SLAVE_TO_MASTER",
+          "dlc": 4,
+          "slot_ms": 10.0
+        },
+        {
+          "name": "TSM_Temperature_B",
+          "frame_id": "0x20",
+          "direction": "SLAVE_TO_MASTER",
+          "dlc": 4,
+          "slot_ms": 10.0
+        },
+        {
+          "name": "LCM_Status",
+          "frame_id": "0x11",
+          "direction": "SLAVE_TO_MASTER",
+          "dlc": 4,
+          "slot_ms": 10.0
+        }
+      ]
+    },
+    {
+      "name": "Diagnostic_Check",
+      "lin_version": "LIN_2_2",
+      "baud_rate": 19200,
+      "entries": [
+        {
+          "name": "Diag_Master_Req",
+          "frame_id": "0x3C",
+          "direction": "MASTER_TO_SLAVE",
+          "dlc": 8,
+          "slot_ms": 20.0
+        },
+        {
+          "name": "LCM_Status",
+          "frame_id": "0x11",
+          "direction": "SLAVE_TO_MASTER",
+          "dlc": 4,
+          "slot_ms": 10.0
+        },
+        {
+          "name": "TSM_Temperature",
+          "frame_id": "0x20",
+          "direction": "SLAVE_TO_MASTER",
+          "dlc": 4,
+          "slot_ms": 10.0
+        },
+        {
+          "name": "DCM_Status",
+          "frame_id": "0x31",
+          "direction": "SLAVE_TO_MASTER",
+          "dlc": 4,
+          "slot_ms": 10.0
+        }
+      ]
+    }
+  ]
+}

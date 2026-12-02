@@ -1,0 +1,37 @@
+{
+  "network_name": "Body_Comfort_LIN_Bus",
+  "lin_version": "LIN_2_2",
+  "baud_rate": 19200,
+  "default_schedule": "Normal_Operation",
+  "slaves": [
+    {
+      "type": "LightingControlModule",
+      "name": "Lighting_Control_Module",
+      "nad": "0x01",
+      "publishes": ["0x11"],
+      "subscribes": ["0x10"]
+    },
+    {
+      "type": "TemperatureSensorModule",
+      "name": "Temperature_Sensor_Module",
+      "nad": "0x02",
+      "initial_cabin_c": 22.5,
+      "initial_ambient_c": 18.0,
+      "over_temp_threshold_c": 55.0,
+      "publishes": ["0x20"],
+      "subscribes": []
+    },
+    {
+      "type": "DoorControlModule",
+      "name": "Door_Control_Module",
+      "nad": "0x03",
+      "publishes": ["0x31"],
+      "subscribes": ["0x30"]
+    }
+  ],
+  "default_master_tx": {
+    "0x10": [2, 75, 0, 0],
+    "0x30": [2, 0, 0],
+    "0x3C": [1, 6, 178, 255, 255, 255, 255, 255]
+  }
+}
